@@ -2,6 +2,8 @@
 
 Each module will is contained in its own folder within the DSECOP repository. The only component of the module that might reside outside of this folder is the sample datasets required to run the notebooks.
 
+Each person should work on their own dev branch until the work is complete and peer-reviewed. The project editor will then merge the `dev` branch with `main`.
+
 Each module/folder should contain a README.md file. This file should include sufficient information about what is this module about, and how one should approach it (i.e., if multiple notebooks reside in this module what the order is - notebooks should be also numbered: `01_intro_to_xyz.ipynb`). The following information should be included in the README file:
 - **A summary** and one or two visualizations or graphics to describe the concept
 - **What is included in this module?** The following topics are expected:
