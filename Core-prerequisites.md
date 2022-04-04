@@ -2,6 +2,6 @@ Below are the topics that any of the DSECOP modules will assume. Each module cou
 
 - Base python - variables/functions/loops/data structures
 - Core functionalities of Numpy, Pandas, and Matplotlib
-- Knowledge of using Google Colab
+- Knowledge of using Google Colab: for a beginner's guide check out Colab's guide as well as [this notebook](https://github.com/soltaniehha/Intro-to-Colab/blob/main/Colab-Intro.ipynb).
 - Basics of working with git and Github
 - Elementary statistics knowledge
