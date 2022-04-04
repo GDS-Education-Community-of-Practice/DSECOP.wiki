@@ -5,6 +5,6 @@ This Wiki page will be home to sharing relevant information such as standardizin
 ## Related pages:
 
 - [Workflow](https://github.com/GDS-Education-Community-of-Practice/DSECOP/wiki/Workflow)
-- [Core pre-requisites for all DSECOP modules](https://github.com/GDS-Education-Community-of-Practice/DSECOP/wiki/Core-pre-requisites)
+- [Core pre-requisites for all DSECOP modules](https://github.com/GDS-Education-Community-of-Practice/DSECOP/wiki/Core-prerequisites)
 - [Common tools across modules](https://github.com/GDS-Education-Community-of-Practice/DSECOP/wiki/Common-tools-across-modules)
 - [Best practices](https://github.com/GDS-Education-Community-of-Practice/DSECOP/wiki/Best-practices)
