@@ -10,11 +10,13 @@ Git Large File Storage (LFS) replaces large files such as audio samples, videos,
 ## pandas/numpy: for data manuplation
 When applicable, the data should be stored as a `pandas` `DataFrame` with a standard name. Please the best practices page for naming conventions. 
 
-## matplotlib/seaborn: for data visualization
+## matplotlib/seaborn/plotly: for data visualization
 Visualizations should be intuitive and follow data visualization best practices such as
 - charts should be clear and communicate information in an efficient way
 - charts should include title/labels/readable axes/legends when applicable 
 
+## Bokeh: for interactive visualizations
+
 ## scikit-learn: for classical predictive ML algorithms
 
-## tensorflow/keras: for deep learning algorithms
+## TensorFlow 2/keras: for deep learning algorithms
