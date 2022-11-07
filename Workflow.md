@@ -27,3 +27,9 @@ Each module/folder should contain a README.md file. This file should include suf
 ### File structure
 Notebooks should be broken down into multiple if they get lengthy and when it is possible. In that case, a numbering format such as the following example should be used: `01_intro_to_xyz.ipynb`. Each notebook should be standalone and can rely on the previous notebooks or other content from the DSECOP repo. Notebooks should have a link to a Colab sandbox according to [this document](https://github.com/GDS-Education-Community-of-Practice/DSECOP/wiki/Best-practices#colab-link-on-the-top). 
 
+### Notebook format
+Each notebook should have the following information on the top:
+- Title
+- Author (name/email)
+- Date created
+- Date updated (this will be only applied to major updates)
